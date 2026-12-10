@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-10T19:33:31Z",
+  "packages": {
+    "debug": {
+      "dependencies": [
+        "ms"
+      ],
+      "extras_activating_this": [],
+      "group": "main",
+      "marker": null,
+      "source": "registry",
+      "version": "4.3.4"
+    },
+    "ms": {
+      "dependencies": [],
+      "extras_activating_this": [],
+      "group": "main",
+      "marker": null,
+      "source": "registry",
+      "version": "2.1.2"
+    },
+    "semver": {
+      "dependencies": [],
+      "extras_activating_this": [],
+      "group": "main",
+      "marker": null,
+      "source": "registry",
+      "version": "7.6.0"
+    }
+  },
+  "pm": "pnpm",
+  "pm_version_tested": "9.0",
+  "pm_version_under_test": "10.34.10",
+  "root": {
+    "dependencies": [
+      "debug",
+      "semver"
+    ],
+    "name": "pnpm-lockfile-merge-key-limiting",
+    "version": "1.0.0"
+  },
+  "schema_version": "1.2",
+  "source_file": "/opt/qa-detection-agents/output/_call-b6dd55a8c73d/pnpm/lockfile-merge-key-limiting-20261210-193331/pnpm-lock.yaml",
+  "warnings": [
+    "supports-color is an optional peer of debug@4.3.4 but is absent from the lockfile snapshot — UA will not report it"
+  ]
+}
