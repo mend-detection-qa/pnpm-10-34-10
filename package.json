@@ -1,0 +1,9 @@
+{
+  "name": "pnpm-lockfile-merge-key-limiting",
+  "version": "1.0.0",
+  "description": "Probe: pnpm 10.34.10 lockfile without YAML merge keys",
+  "dependencies": {
+    "debug": "^4.3.4",
+    "semver": "^7.6.0"
+  }
+}
