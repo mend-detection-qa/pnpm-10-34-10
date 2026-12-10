@@ -1,0 +1,41 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+  .:
+    dependencies:
+      debug:
+        specifier: ^4.3.4
+        version: 4.3.4
+      semver:
+        specifier: ^7.6.0
+        version: 7.6.0
+
+packages:
+  debug@4.3.4:
+    resolution: {integrity: sha512-PRWFHuSU57sTExRIpTqsvU7HwHpcnNUXNnXauEzesFMciAIboIY8OEIzdEO98lMcMvt0emxpNXKrzUBRvtbVmA==}
+    engines: {node: '>=6.0'}
+    peerDependencies:
+      supports-color: '*'
+    peerDependenciesMeta:
+      supports-color:
+        optional: true
+
+  ms@2.1.2:
+    resolution: {integrity: sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ1DmEGB0EVROFK/8MNHC7JNwRe4//iEt4mfJeITqNjv2BodHMwJBOFVKg==}
+
+  semver@7.6.0:
+    resolution: {integrity: sha512-ENLGcdad6a3lYwIZDMOkRDFV1g4RnlLNiCAGETM/M28gLJLKAz9JlCbB1YnEDQiHKMFkMoUEMBMFiGaUNEOBA==}
+    engines: {node: '>=10'}
+
+snapshots:
+  debug@4.3.4:
+    dependencies:
+      ms: 2.1.2
+
+  ms@2.1.2: {}
+
+  semver@7.6.0: {}
