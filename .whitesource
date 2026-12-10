@@ -1,0 +1,9 @@
+{
+  "scanSettings": {
+    "configMode": "AUTO",
+    "versioning": {
+      "pnpm": "10.34.10",
+      "node": "20.17.0"
+    }
+  }
+}
